@@ -13,3 +13,6 @@ The following images offer inspiration and a concept of how it should look like:
 ![Gas_Station_2](https://user-images.githubusercontent.com/58236682/162311093-66c8358b-b7b8-464f-8823-9cf4c705336e.png)
 
 ![Gas_Station_1](https://user-images.githubusercontent.com/58236682/162311117-89605bf4-6999-40fa-b744-d2d5a3a5eb60.png)
+
+![Gas_Station_6](https://user-images.githubusercontent.com/58236682/164310836-ee5a3451-f1db-4471-8312-28aea572c90b.png)
+
